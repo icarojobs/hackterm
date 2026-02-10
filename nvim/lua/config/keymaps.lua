@@ -1,0 +1,2 @@
+-- Keymaps customizados do HackTerm
+-- Os keymaps padrão do LazyVim já estão incluídos

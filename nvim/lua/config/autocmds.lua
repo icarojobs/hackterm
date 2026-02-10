@@ -1,0 +1,2 @@
+-- Autocommands do HackTerm
+-- Os autocommands padrão do LazyVim já estão incluídos
